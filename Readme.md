@@ -1,5 +1,11 @@
 # Room Scenes
 
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomastunc&repository=ha-room-scenes&category=integration)
+
+[![Validate](https://github.com/thomastunc/ha-room-scenes/actions/workflows/validate.yml/badge.svg)](https://github.com/thomastunc/ha-room-scenes/actions/workflows/validate.yml)
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
+[![GitHub release](https://img.shields.io/github/v/release/thomastunc/ha-room-scenes)](https://github.com/thomastunc/ha-room-scenes/releases)
+
 Hue-style room scenes for Home Assistant. No bridge or vendor app required.
 
 Room Scenes builds on your Home Assistant **areas**. Every area with lights becomes a room with its own
@@ -28,9 +34,9 @@ real `scene.*` entities, so you can use them in dashboards, automations, voice a
 
 ## Installation (HACS)
 
-1. HACS → ⋮ → *Custom repositories* → add this repository as type **Integration**.
+1. Click the button above. Or in HACS go to ⋮ → *Custom repositories* and add this repository as type **Integration**.
 2. Install **Room Scenes** and restart Home Assistant.
-3. *Settings → Devices & services → Add integration → Room Scenes*.
+3. *Settings → Devices & services → Add integration → Room Scenes*, or use [this link](https://my.home-assistant.io/redirect/config_flow_start/?domain=room_scenes).
 4. Open **Room Scenes** in the sidebar.
 
 Make sure your lights are assigned to areas. Room Scenes only shows areas that contain at least one light.
@@ -84,6 +90,9 @@ npm install
 npm run build      # builds custom_components/room_scenes/frontend/*.js
 npm run watch
 ```
+
+The built files are committed, so HACS can install them as they are. CI checks that they match the source, so run
+`npm run build` before you commit.
 
 The frontend uses Preact and esbuild and is fully self-styled, so it doesn't depend on internal Home Assistant
 elements apart from `ha-icon` and `ha-card`.
